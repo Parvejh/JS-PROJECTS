@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS PROJECT 1 | Interactive Counter + Color Switcher</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer ></script>
+</head>
+<body>
+    <main>
+        <div id="output">
+            <h1 id="opdisplay">
+                0
+            </h1>
+        </div>
+        <div id="buttons">
+            <button id="plus">
+                +
+            </button>
+            <button id="sub">
+                -
+            </button>
+            <button id="reset">
+                Reset
+            </button>
+            <input type="number" name="stepInput" min="1" max="100" id="stepInput">
+        </div>
+        <div id="colour">
+            <input type="color" class="swatch" data-color="#hex" name="" id="">
+            <input type="color" class="swatch" data-color="#hex" name="" id="">
+            <input type="color" class="swatch" data-color="#hex" name="" id="">
+            <input type="color" class="swatch" data-color="#hex" name="" id="">
+            <input type="color" class="swatch" data-color="#hex" name="" id="">
+        </div>
+        <div id="info">
+            <p>
+                Arrow Up - Increase Count
+            </p>
+            <p>
+                Arrow Down - Decrease Count
+            </p>
+            <p>
+                R or 0 - Reset Counter
+            </p>
+        </div>
+        <div id="error"></dv>
+    </main>
+</body>
+</html>
