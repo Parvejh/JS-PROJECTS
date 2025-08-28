@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-bottom:1px solid black
+}
+#input{
+    width: 80%;
+}
+
+#input form{
+    display: flex;
+    gap:10px;
+    width: 100%;
+}
+#input form input{
+    padding: 10px;
+    font-size:1.5rem;
+    flex-grow: 1;
+    outline:none;
+    border-radius: 5px;
+}
+
+#input form input:focus{
+    outline-style: auto;
+    outline-color: yellow;
+}
+#input form button{
+    padding: 10px;
+    font-size:1.5rem;
+    background: green;
+    border:1px solid greenyellow;
+    border-radius:5px;  
+    color:white;
+    cursor: pointer;
+}
+#info{
+    margin-top: 20px;
+    font-size:1.2rem;
+}
+
+#container{
+    height: 80vh;
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top:30px;
+    margin: auto;
+}
+
+#container .filters{
+    width: 100%;
+    display:flex;
+    padding: 10px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#container .filters .filter{
+    border:1px solid black;
+    padding:5px 10px;
+    border-radius: 5px;
+    font-size:1.2rem;
+    cursor:pointer;
+}
+
+.active{
+    background: black;
+    color:white;
+}
+
+#taskList{
+    width: 100%;
+    margin-top: 20px;
+    max-height: 50vh;
+    overflow-y: auto;
+    list-style: none;
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+#taskList li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 5px;
+}
+#taskList li:hover{
+    background: #eee;
+}
+#taskList li button{
+    padding: 5px;
+    color:white;
+    border:none;
+    border-radius: 5px;
+    cursor:pointer;
+    opacity: .5;
+}
+
+.taskItem{
+    flex-grow: 1;
+    font-size:1.2rem;
+    background: transparent;
+    border:none;
+}
+.editInput {
+  padding: 4px 8px;
+  font-size: 1rem;
+  flex-grow: 1;
+}
+
+.donebtn{
+    background: rgba(0, 128, 0, 0.8);
+}
+.donebtn:hover{
+    background: rgba(0, 128, 0, 1);
+}
+.deletebtn{
+    background: rgba(255, 0, 0, 0.504);;
+}
+.deletebtn:hover{
+    background: rgba(255, 0, 0, 1);;
+}
+.completed {
+    color:#ccc;
+    text-decoration: line-through;
+}
